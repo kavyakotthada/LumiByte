@@ -1,0 +1,176 @@
+[
+  {
+    "id": "GJV6hDJ_jL",
+    "title": "New Chat",
+    "createdAt": "2025-11-14T13:09:37.744Z",
+    "messages": []
+  },
+  {
+    "id": "IRBFYkZdyt",
+    "title": "New Chat",
+    "createdAt": "2025-11-14T13:03:59.696Z",
+    "messages": []
+  },
+  {
+    "id": "vjhGjyH2-S",
+    "title": "New Chat",
+    "createdAt": "2025-11-14T13:03:35.710Z",
+    "messages": [
+      {
+        "id": "nRechVq3",
+        "role": "user",
+        "text": "i want sql questions",
+        "createdAt": "2025-11-14T13:03:56.434Z"
+      },
+      {
+        "id": "ZDS1H8Zs",
+        "role": "assistant",
+        "title": "User Signup Stats",
+        "description": "New user signups by channel and country.",
+        "table": {
+          "columns": [
+            "Date",
+            "Country",
+            "Channel",
+            "New Users"
+          ],
+          "rows": [
+            [
+              "2025-11-01",
+              "IN",
+              "Organic",
+              512
+            ],
+            [
+              "2025-11-01",
+              "US",
+              "Paid",
+              240
+            ],
+            [
+              "2025-11-02",
+              "IN",
+              "Referral",
+              130
+            ]
+          ]
+        },
+        "createdAt": "2025-11-14T13:03:56.434Z",
+        "feedback": {
+          "likes": 0,
+          "dislikes": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "MUHo-nXrkQ",
+    "title": "New Chat",
+    "createdAt": "2025-11-14T13:02:59.465Z",
+    "messages": [
+      {
+        "id": "QTsjqoPF",
+        "role": "user",
+        "text": "i want some sql questions",
+        "createdAt": "2025-11-14T13:03:19.417Z"
+      },
+      {
+        "id": "1r29RKaQ",
+        "role": "assistant",
+        "title": "Monthly Sales Overview",
+        "description": "Summary of monthly sales across regions.",
+        "table": {
+          "columns": [
+            "Month",
+            "Region",
+            "Sales",
+            "Orders"
+          ],
+          "rows": [
+            [
+              "Jan 2025",
+              "North",
+              12345,
+              120
+            ],
+            [
+              "Jan 2025",
+              "South",
+              9876,
+              95
+            ],
+            [
+              "Feb 2025",
+              "North",
+              14321,
+              150
+            ],
+            [
+              "Feb 2025",
+              "South",
+              11200,
+              110
+            ]
+          ]
+        },
+        "createdAt": "2025-11-14T13:03:19.417Z",
+        "feedback": {
+          "likes": 0,
+          "dislikes": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "2X5NV7G6uI",
+    "title": "New Chat",
+    "createdAt": "2025-11-14T12:57:36.691Z",
+    "messages": [
+      {
+        "id": "TWz1Alwe",
+        "role": "user",
+        "text": "i want favourite places in india",
+        "createdAt": "2025-11-14T12:58:09.216Z"
+      },
+      {
+        "id": "J2Z0ZQ67",
+        "role": "assistant",
+        "title": "User Signup Stats",
+        "description": "New user signups by channel and country.",
+        "table": {
+          "columns": [
+            "Date",
+            "Country",
+            "Channel",
+            "New Users"
+          ],
+          "rows": [
+            [
+              "2025-11-01",
+              "IN",
+              "Organic",
+              512
+            ],
+            [
+              "2025-11-01",
+              "US",
+              "Paid",
+              240
+            ],
+            [
+              "2025-11-02",
+              "IN",
+              "Referral",
+              130
+            ]
+          ]
+        },
+        "createdAt": "2025-11-14T12:58:09.216Z",
+        "feedback": {
+          "likes": 7,
+          "dislikes": 5
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "table_sales",
+    "title": "Monthly Sales Overview",
+    "description": "Summary of monthly sales across regions.",
+    "table": {
+      "columns": ["Month", "Region", "Sales", "Orders"],
+      "rows": [
+        ["Jan 2025", "North", 12345, 120],
+        ["Jan 2025", "South", 9876, 95],
+        ["Feb 2025", "North", 14321, 150],
+        ["Feb 2025", "South", 11200, 110]
+      ]
+    }
+  },
+  {
+    "id": "table_users",
+    "title": "User Signup Stats",
+    "description": "New user signups by channel and country.",
+    "table": {
+      "columns": ["Date", "Country", "Channel", "New Users"],
+      "rows": [
+        ["2025-11-01", "IN", "Organic", 512],
+        ["2025-11-01", "US", "Paid", 240],
+        ["2025-11-02", "IN", "Referral", 130]
+      ]
+    }
+  }
+]
